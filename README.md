@@ -1,9 +1,9 @@
 ### Testimony Adeniran
 
-I am a Computer Engineering undergraduate at Obafemi Awolowo University (OAU) and NLNG Scholar. I build self-hosted n8n and MCP automation workflows and lead brand design systems.
+I am a Computer Engineering undergraduate at Obafemi Awolowo University (OAU) and NLNG Scholar. I build self-hosted n8n and MCP automation workflows and have lead brand design team before.
 
-- **Portfolio:** https://pages.dev
-- **LinkedIn:** https://linkedin.com
+- **Portfolio:** https://testimonyadeniran.pages.dev
+- **LinkedIn:** https://linkedin.com/in/testimonyadeniran
 - **Email:** adenirantesty2014@gmail.com
 
 ### My Selected Systems
