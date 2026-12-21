@@ -1,6 +1,6 @@
 ### Testimony Adeniran
 
-**AI Automation Engineer & Brand Design Lead.** I architect self-hosted n8n and MCP workflows that eliminate manual operations, and previously led a brand design team. Currently pursuing a B.Sc. in Computer Engineering at Obafemi Awolowo University (OAU) · NLNG Undergraduate Scholar.
+**AI Automation Engineer & Brand Designer.** I architect self-hosted n8n and MCP workflows that eliminate manual operations, and previously led a brand design team. Currently pursuing a B.Sc. in Computer Engineering at Obafemi Awolowo University (OAU) · NLNG Undergraduate Scholar.
 
 - **Portfolio:** https://testimonyadeniran.pages.dev 
 - **LinkedIn:** https://linkedin.com/in/testimonyadeniran 
